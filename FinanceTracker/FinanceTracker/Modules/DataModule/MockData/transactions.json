@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4A08AB5C-BE0D-46C4-B5E5-52A04A7E33A1",
+    "label": "Example",
+    "type": "Self-account",
+    "from": "Sber",
+    "to": "T-Bank",
+    "sum": 0,
+    "date": "2009-05-6T08:45:00Z"
+  }
+]
